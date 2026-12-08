@@ -1,0 +1,33 @@
+# Maven build output
+target/
+
+# Compiled files and packaged artifacts
+*.class
+*.jar
+*.war
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases
+*.mv.db
+*.trace.db
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+/nbproject/private/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+@startuml
+left to right direction
+
+actor "Usuário da API" as Usuario
+
+rectangle "Padaria Medeiros API" {
+  usecase "Criar Cliente" as ClienteCriar
+  usecase "Listar Clientes" as ClienteListar
+  usecase "Consultar Cliente\npor ID" as ClienteConsultar
+  usecase "Atualizar Cliente" as ClienteAtualizar
+  usecase "Excluir Cliente" as ClienteExcluir
+
+  usecase "Criar Produto" as ProdutoCriar
+  usecase "Listar Produtos" as ProdutoListar
+  usecase "Consultar Produto\npor ID" as ProdutoConsultar
+  usecase "Atualizar Produto" as ProdutoAtualizar
+  usecase "Excluir Produto" as ProdutoExcluir
+
+  usecase "Criar Pedido" as PedidoCriar
+  usecase "Listar Pedidos" as PedidoListar
+  usecase "Consultar Pedido\npor ID" as PedidoConsultar
+  usecase "Atualizar Pedido" as PedidoAtualizar
+  usecase "Excluir Pedido" as PedidoExcluir
+}
+
+Usuario -- ClienteCriar
+Usuario -- ClienteListar
+Usuario -- ClienteConsultar
+Usuario -- ClienteAtualizar
+Usuario -- ClienteExcluir
+
+Usuario -- ProdutoCriar
+Usuario -- ProdutoListar
+Usuario -- ProdutoConsultar
+Usuario -- ProdutoAtualizar
+Usuario -- ProdutoExcluir
+
+Usuario -- PedidoCriar
+Usuario -- PedidoListar
+Usuario -- PedidoConsultar
+Usuario -- PedidoAtualizar
+Usuario -- PedidoExcluir
+@enduml
